@@ -1,0 +1,28 @@
+{
+  "name": "incidentfox-clean-room-demo",
+  "version": "1.0.0",
+  "description": "Clean-room TypeScript demo of a public AI SRE incident workflow using synthetic data and mocked integrations.",
+  "type": "module",
+  "bin": {
+    "incidentfox-demo": "dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build --silent && node dist/src/index.js",
+    "test": "npm run build --silent && node --test dist/test/*.test.js",
+    "validate": "npm run test --silent && node scripts/validate.mjs"
+  },
+  "keywords": [
+    "incident-response",
+    "sre",
+    "typescript",
+    "clean-room",
+    "mock-integrations"
+  ],
+  "author": "Clean-room public implementation",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
